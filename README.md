@@ -60,8 +60,7 @@ flowchart TD
 
 Clone the repository:
 
-    git clone https://github.com/Dozkiller04/atmos-iq-iot-weather-station.git
-    cd atmos-iq-iot-weather-station
+    https://github.com/AyushPatil1708/Atmos-iq-iot-weather-station.git
 
 Create a virtual environment:
 

@@ -62,6 +62,7 @@ Clone the repository:
 
   git clone https://github.com/AyushPatil1708/Atmos-iq-iot-weather-station.git
   cd Atmos-iq-iot-weather-station
+  
 Create a virtual environment:
 
     python -m venv venv

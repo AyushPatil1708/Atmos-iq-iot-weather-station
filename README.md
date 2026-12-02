@@ -113,6 +113,6 @@ Use only on a trusted network.
 
 ## Developer
 
-AyushPatil@1708
+AyushPatil1708
 
 ATMOS IQ | Intelligent Environmental Monitoring
